@@ -1,0 +1,19 @@
+prefix: "§6[AltLink]§r "
+messages:
+  join-restriction: "§cYou cannot join using this account because another linked account is already online."
+  successful-link: "§aYou are now linked to §6%target%§a."
+  successful-unlink: "§aYou have unlinked §6%target%§a."
+  permission-error: "§cYou do not have permission to use this command."
+# Geyser / Floodgate prefixes that are ignored when matching Bedrock usernames.
+# Both are supported automatically, so you do NOT need to change the Floodgate
+# prefix for linking to work.
+bedrock:
+  prefixes:
+    - "."
+    - "_"
+configuration:
+  max-accounts-per-profile: 64
+  auto-backup: true
+  debug-logging: false
+database:
+  backup-on-modifications: true

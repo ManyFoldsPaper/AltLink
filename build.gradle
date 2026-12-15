@@ -1,0 +1,49 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        url "https://repo.papermc.io/repository/maven-public/"
+    }
+}
+
+apply plugin: 'java'
+
+group = 'com.rayyan.altlink'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
+}
+
+dependencies {
+    // Paper API - provided by the server at runtime (must not be bundled)
+    compileOnly 'io.papermc.paper:paper-api:26.3.build.166-beta'
+
+    // SQLite for persistent storage
+    implementation 'org.xerial:sqlite-jdbc:3.45.0.0'
+
+    // JSON handling
+    implementation 'com.google.code.gson:gson:2.10.1'
+
+    // Test dependencies
+    testImplementation 'junit:junit:4.13.2'
+}
+
+application {
+    mainClass = 'com.rayyan.altlink.AltLinkPlugin'
+}
+
+jar {
+    manifest {
+        attributes 'Main-Class': 'com.rayyan.altlink.AltLinkPlugin'
+    }
+    from {
+        configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
+    }
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}

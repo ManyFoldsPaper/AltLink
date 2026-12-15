@@ -1,0 +1,35 @@
+name: AltLink
+main: com.rayyan.altlink.AltLinkPlugin
+version: 1.0.0
+api-version: 1.21
+author: Rayyan
+commands:
+  altlink:
+    description: AltLink plugin commands
+    usage: /altlink <command>
+    aliases: [link]
+permissions:
+  altlink.use:
+    description: Basic AltLink permission
+    default: op
+  altlink.link:
+    description: Allows linking accounts
+    default: op
+  altlink.unlink:
+    description: Allows unlinking accounts
+    default: op
+  altlink.admin:
+    description: Allows administrative commands
+    default: op
+  altlink.info:
+    description: Allows viewing account info
+    default: op
+  altlink.list:
+    description: Allows listing linked accounts
+    default: op
+  altlink.reload:
+    description: Allows reloading config
+    default: op
+  altlink.help:
+    description: Allows viewing help
+    default: op
