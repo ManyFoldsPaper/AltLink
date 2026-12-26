@@ -15,7 +15,7 @@
 
 ## Requirements
 
-- Paper (or a compatible fork) with an API version matching the one in `plugin.yml`
+- Paper (or a compatible fork) 26.4 / Minecraft 26.4
 - Java 21+ (the project targets Java 25)
 - Geyser/Floodgate is optional
 
@@ -27,13 +27,13 @@
 gradle build
 ```
 
-The plugin JAR is written to `build/libs/AltLink-1.0.0.jar`. It is a shaded JAR containing the SQLite JDBC driver; Paper API is `compileOnly` and is provided by the server.
+The plugin JAR is written to `build/libs/AltLink-1.1.0.jar`. It is a shaded JAR containing the SQLite JDBC driver; Paper API is `compileOnly` and is provided by the server.
 
 The SQLite driver ships native libraries for all supported platforms, which is why the JAR is around 14 MB.
 
 ## Installation
 
-1. Put `AltLink-1.0.0.jar` in your server's `plugins/` directory.
+1. Put `AltLink-1.1.0.jar` in your server's `plugins/` directory.
 2. Start the server.
 3. Run `/altlink help` in game.
 4. Optionally edit `plugins/AltLink/config.yml` and run `/altlink reload`.
